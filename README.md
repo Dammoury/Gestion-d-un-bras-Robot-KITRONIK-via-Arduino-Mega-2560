@@ -95,7 +95,7 @@ $$\theta(j) = \theta_{\text{départ}} + \left(\frac{\theta_{\text{arrivée}} - \
 ### Prérequis logiciels
 * **LabVIEW** (développé sous LabVIEW 2026)
 * **VIPM (VI Package Manager)** avec le package **Digilent LINX** installé
-* Firmware LINX téléversé sur l'**Arduino Mega 2560** (*Tools $\rightarrow$ MakerHub $\rightarrow$ LINX $\rightarrow$ LINX Firmware Wizard*)
+* Firmware LINX téléversé sur l'**Arduino Mega 2560** (Tools $\rightarrow$ MakerHub $\rightarrow$ LINX $\rightarrow$ LINX Firmware Wizard)
 
 ### Procédure de mise en œuvre
 1. **Configuration avant lancement :**
