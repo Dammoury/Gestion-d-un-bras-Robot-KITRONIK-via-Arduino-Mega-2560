@@ -103,5 +103,5 @@ $$\theta(j) = \theta_{\text{départ}} + \left(\frac{\theta_{\text{arrivée}} - \
    * Vérifier que le bouton `OK` est configuré en *Armement au relâchement*.
    * S'assurer que l'interrupteur `Mode Automatique` est sur `False`.
 2. **Validation du Mode Manuel :** Lancer le VI et déplacer chaque curseur individuellement (`Base`, `Épaule 1`, `Épaule 2`, `Pince`) pour vérifier le sens de rotation et l'absence de point dur.
-3. **Acquisition de la trajectoire :** Positionner le bras sur la posture de départ $P_0\$ et cliquer sur `OK`. Répéter l'opération pour les points intermédiaires $P_1, P_2, \dots$ *(Conseil : ré-enregistrer $P_0\$ en dernière position pour obtenir un cycle fermé sans retour brusque).*
+3. **Acquisition de la trajectoire :** Positionner le bras sur la posture de départ $P_0\$ et cliquer sur `OK`. Répéter l'opération pour les points intermédiaires $P_1, P_2, \dots$
 4. **Exécution Automatique :** Basculer `Mode Automatique` sur `True` pour observer le suivi fluide de la trajectoire, puis repasser sur `False` en fin de cycle avant de cliquer sur `Stop`.
